@@ -1,0 +1,7 @@
+GEMINI_API_KEY
+.env
+.tmp/
+node_modules/
+__pycache__/
+*.pyc
+dist/

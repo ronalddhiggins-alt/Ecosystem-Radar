@@ -1,0 +1,535 @@
+[
+  {
+    "source": "www.mymobilelyfe.com",
+    "headline": "The Human + AI Partnership: Why Collaboration is the Future",
+    "url": "https://www.mymobilelyfe.com/artificial-intelligence/the-human-ai-partnership-why-collaboration-is-the-future/",
+    "snippet": "[READ MORE](https://www.mymobilelyfe.com/artificial-intelligence/automate-creative-using-ai-to-generate-test-and-iterate-marketing-creatives-at-scale/). [READ MORE](https://www.mymobilelyfe.com/artifi",
+    "topic_label": "The Partnership Project",
+    "topic_category": "Our Work",
+    "fetched_at": "2026-02-28T13:31:16.888912+00:00",
+    "sentiment_score": 1.0,
+    "sentiment_label": "Positive",
+    "topics": [
+      "AI Collaboration"
+    ],
+    "relevance": "High"
+  },
+  {
+    "source": "partnershiponai.org",
+    "headline": "[PDF] Human - AI Collaboration Framework and Case Studies",
+    "url": "https://partnershiponai.org/wp-content/uploads/2021/08/CPAIS-Framework-and-Case-Studies-9-23.pdf",
+    "snippet": "[Low, moderate, high] Human-AI Collaboration- Framework 07 Human-AI Collaboration - Case 1 CASE 1: Virtual Assistants and Users Claire Leibowicz, Program Lead (PAI) Context/Scenario Employing a person",
+    "topic_label": "The Partnership Project",
+    "topic_category": "Our Work",
+    "fetched_at": "2026-02-28T13:31:16.888991+00:00",
+    "sentiment_score": 1.0,
+    "sentiment_label": "Positive",
+    "topics": [
+      "AI Collaboration"
+    ],
+    "relevance": "High"
+  },
+  {
+    "source": "www.workhuman.com",
+    "headline": "Human-AI Collaboration: Shaping the Future of Intelligent Partnerships",
+    "url": "https://www.workhuman.com/blog/human-ai-collaboration/",
+    "snippet": "* Introduction to human-AI collaboration. * Impact of human collaboration with AI systems. * Examples of human-AI collaboration. Explore the outcomes of **human-AI collaboration**, from understanding ",
+    "topic_label": "The Partnership Project",
+    "topic_category": "Our Work",
+    "fetched_at": "2026-02-28T13:31:16.889002+00:00",
+    "sentiment_score": 1.0,
+    "sentiment_label": "Positive",
+    "topics": [
+      "AI Collaboration"
+    ],
+    "relevance": "High"
+  },
+  {
+    "source": "thedecisionlab.com",
+    "headline": "Human-AI Collaboration - The Decision Lab",
+    "url": "https://thedecisionlab.com/reference-guide/computer-science/human-ai-collaboration",
+    "snippet": "*Human-AI collaboration (HAIC)* refers to humans and artificial intelligence working together to achieve optimal outcomes. Human-AI collaboration (HAIC)occurs when we apply artificial intelligence (AI",
+    "topic_label": "The Partnership Project",
+    "topic_category": "Our Work",
+    "fetched_at": "2026-02-28T13:31:16.889012+00:00",
+    "sentiment_score": 1.0,
+    "sentiment_label": "Positive",
+    "topics": [
+      "AI Collaboration"
+    ],
+    "relevance": "High"
+  },
+  {
+    "source": "dhinsights.org",
+    "headline": "The Human-AI Partnership: An Intelligence Leap for Healthcare",
+    "url": "https://dhinsights.org/blog/the-human-ai-partnership-an-intelligence-leap-for-healthcare/",
+    "snippet": "The future of healthcare is collaborative intelligence. Combining the strengths of humans and AI can improve efficiency and patient care.",
+    "topic_label": "The Partnership Project",
+    "topic_category": "Our Work",
+    "fetched_at": "2026-02-28T13:31:16.889020+00:00",
+    "sentiment_score": 0.0,
+    "sentiment_label": "Neutral",
+    "topics": [
+      "AI Collaboration",
+      "Healthcare"
+    ],
+    "relevance": "High"
+  },
+  {
+    "source": "www.youtube.com",
+    "headline": "RepoPrompt MCP Server: The Context Bridge Cursor ... - YouTube",
+    "url": "https://www.youtube.com/watch?v=QdadkhqGzYs",
+    "snippet": "... AI can search & select files itself True multi-repo context (work across projects) Token-efficient codemaps 🛠️ 15+ MCP tools exposed Your AI",
+    "topic_label": "The Bridge AI Tool",
+    "topic_category": "Our Work",
+    "fetched_at": "2026-02-28T13:31:18.383034+00:00",
+    "sentiment_score": 0.0,
+    "sentiment_label": "Neutral",
+    "topics": [
+      "General"
+    ],
+    "relevance": "Medium"
+  },
+  {
+    "source": "news.ycombinator.com",
+    "headline": "Save AI coding context across tools via Git hooks | Hacker News",
+    "url": "https://news.ycombinator.com/item?id=47124814",
+    "snippet": "| |  | | --- | | Show HN: AI-context-bridge – Save AI coding context across tools via Git hooks (github.com/himanshuskukla) | | 1 point by himanshuDS 15 hours ago | hide | past | favorite | 1 comment ",
+    "topic_label": "The Bridge AI Tool",
+    "topic_category": "Our Work",
+    "fetched_at": "2026-02-28T13:31:18.383088+00:00",
+    "sentiment_score": 0.0,
+    "sentiment_label": "Neutral",
+    "topics": [
+      "AI Tools",
+      "Media"
+    ],
+    "relevance": "High"
+  },
+  {
+    "source": "medium.com",
+    "headline": "We Built Bridges to AI, But Not Between Our Tools | by Ali BaderEddin",
+    "url": "https://medium.com/@alibadereddin/we-built-bridges-to-ai-but-not-between-our-tools-e1ec55b48559",
+    "snippet": "Open any tool → UCP provides full project context; Need AI help → MCP connects to AI with rich context; Switch tools → Context flows seamlessly",
+    "topic_label": "The Bridge AI Tool",
+    "topic_category": "Our Work",
+    "fetched_at": "2026-02-28T13:31:18.383095+00:00",
+    "sentiment_score": 0.0,
+    "sentiment_label": "Neutral",
+    "topics": [
+      "AI Tools"
+    ],
+    "relevance": "High"
+  },
+  {
+    "source": "www.reddit.com",
+    "headline": "The AI Context across Tools Struggle is Real : r/ClaudeAI - Reddit",
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1n8btyd/the_ai_context_across_tools_struggle_is_real/",
+    "snippet": "# The AI Context across Tools Struggle is Real. I keep bouncing between ChatGPT, Claude, and Perplexity depending on the task. Just yesterday I wasted 10+ minutes walking chatgpt + perplexity through ",
+    "topic_label": "The Bridge AI Tool",
+    "topic_category": "Our Work",
+    "fetched_at": "2026-02-28T13:31:18.383103+00:00",
+    "sentiment_score": 0.0,
+    "sentiment_label": "Neutral",
+    "topics": [
+      "AI Tools"
+    ],
+    "relevance": "High"
+  },
+  {
+    "source": "www.youtube.com",
+    "headline": "Build ANY AI Agent with this Context Engineering Blueprint - YouTube",
+    "url": "https://www.youtube.com/watch?v=ni8Xl0ANx0E",
+    "snippet": "... AI agents with tools like Cursor and Claude Code! The problem isn't your coding assistant or the LLM - it's the context you're providing.",
+    "topic_label": "The Bridge AI Tool",
+    "topic_category": "Our Work",
+    "fetched_at": "2026-02-28T13:31:18.383110+00:00",
+    "sentiment_score": 1.0,
+    "sentiment_label": "Positive",
+    "topics": [
+      "General"
+    ],
+    "relevance": "Medium"
+  },
+  {
+    "source": "prismreports.org",
+    "headline": "Code of Ethics - Prism Reports",
+    "url": "https://prismreports.org/about/code-of-ethics/",
+    "snippet": "The way reporters interact with sources and the information they provide is a matter of integrity that Prism takes seriously. When speaking with sources, Prism reporters prioritize transparency and co",
+    "topic_label": "Prism Bias Detection",
+    "topic_category": "Our Work",
+    "fetched_at": "2026-02-28T13:31:20.749338+00:00",
+    "sentiment_score": 0.0,
+    "sentiment_label": "Neutral",
+    "topics": [
+      "Media"
+    ],
+    "relevance": "Medium"
+  },
+  {
+    "source": "www.sciencedirect.com",
+    "headline": "A systematic review on media bias detection - ScienceDirect.com",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0957417423021437",
+    "snippet": "In this respect, we present a systematic review of the literature related to media bias detection, in order to characterize and classify the different types of media bias, and to explore the state-of-",
+    "topic_label": "Prism Bias Detection",
+    "topic_category": "Our Work",
+    "fetched_at": "2026-02-28T13:31:20.749390+00:00",
+    "sentiment_score": -1.0,
+    "sentiment_label": "Negative",
+    "topics": [
+      "Technology",
+      "Media",
+      "Research"
+    ],
+    "relevance": "Medium"
+  },
+  {
+    "source": "arxiv.org",
+    "headline": "A Framework for Producing Interpretable Political Bias Embeddings ...",
+    "url": "https://arxiv.org/abs/2505.24646",
+    "snippet": "... bias scores to news articles based on their alignment with these indicators. ... Bibliographic Tools. Bibliographic and Citation Tools.",
+    "topic_label": "Prism Bias Detection",
+    "topic_category": "Our Work",
+    "fetched_at": "2026-02-28T13:31:20.749397+00:00",
+    "sentiment_score": -1.0,
+    "sentiment_label": "Negative",
+    "topics": [
+      "General"
+    ],
+    "relevance": "Medium"
+  },
+  {
+    "source": "www.envisioning.com",
+    "headline": "Prism | Research - Envisioning.io",
+    "url": "https://www.envisioning.com/research/prism",
+    "snippet": "Cryptographic tools proving attributes like age or humanity without revealing underlying data. TRL. 7/9.",
+    "topic_label": "Prism Bias Detection",
+    "topic_category": "Our Work",
+    "fetched_at": "2026-02-28T13:31:20.749404+00:00",
+    "sentiment_score": 1.0,
+    "sentiment_label": "Positive",
+    "topics": [
+      "Research"
+    ],
+    "relevance": "Medium"
+  },
+  {
+    "source": "www.nature.com",
+    "headline": "AI algorithm transparency, pipelines for trust not prisms - Nature",
+    "url": "https://www.nature.com/articles/s41599-025-05116-z",
+    "snippet": "The results indicated that AI algorithm transparency significantly mitigates the negative relationship between a general negative attitude toward AI and trust in the parent company, particularly when ",
+    "topic_label": "Prism Bias Detection",
+    "topic_category": "Our Work",
+    "fetched_at": "2026-02-28T13:31:20.749410+00:00",
+    "sentiment_score": 0.0,
+    "sentiment_label": "Neutral",
+    "topics": [
+      "General"
+    ],
+    "relevance": "Medium"
+  },
+  {
+    "source": "www.instagram.com",
+    "headline": "Ron Higgins (@cletusmaxx) • Instagram photos and videos",
+    "url": "https://www.instagram.com/cletusmaxx/",
+    "snippet": "We just launched something new: The Bridge. Here's the problem it solves: Every time you start a new AI session, your partner starts from zero.",
+    "topic_label": "Ron Higgins AI",
+    "topic_category": "Our Work",
+    "fetched_at": "2026-02-28T13:31:22.827305+00:00",
+    "sentiment_score": 0.0,
+    "sentiment_label": "Neutral",
+    "topics": [
+      "General"
+    ],
+    "relevance": "Medium"
+  },
+  {
+    "source": "www.facebook.com",
+    "headline": "Ron Higgins Music A.K.A CletusMaxx Music Publishing - Facebook",
+    "url": "https://www.facebook.com/RonHigginsMusic2016/",
+    "snippet": "\"Centaur\" Collaboration: Managed by a Human-AI Team consisting of Ron Higgins and his AI partner, \"Antigravity.\" Workflow Vertical Integration: Higgins",
+    "topic_label": "Ron Higgins AI",
+    "topic_category": "Our Work",
+    "fetched_at": "2026-02-28T13:31:22.827331+00:00",
+    "sentiment_score": 0.0,
+    "sentiment_label": "Neutral",
+    "topics": [
+      "Music",
+      "Media"
+    ],
+    "relevance": "Medium"
+  },
+  {
+    "source": "x.com",
+    "headline": "Ron Higgins Music A.K.A. CletusMaxx (@RonHiggins2016) / Posts / X",
+    "url": "https://x.com/ronhiggins2016",
+    "snippet": "Just published my debut novel \"Some Battles Choose You\" - tech workers fighting for democratic governance. Co-written with Claude AI. $0.99 Amazon: amazon.com/",
+    "topic_label": "Ron Higgins AI",
+    "topic_category": "Our Work",
+    "fetched_at": "2026-02-28T13:31:22.827338+00:00",
+    "sentiment_score": 0.0,
+    "sentiment_label": "Neutral",
+    "topics": [
+      "Music"
+    ],
+    "relevance": "Medium"
+  },
+  {
+    "source": "www.linkedin.com",
+    "headline": "Ron Higgins: Human-AI Collaboration & Creative Tools - LinkedIn",
+    "url": "https://www.linkedin.com/posts/ronald-higgins-1836bb27a_a-minimum-viable-product-mvp-is-a-basic-activity-7432087541887180801-Ekla",
+    "snippet": "Based in Mandan, North Dakota. Active under the names Ron Higgins, CletusMaxx, CletusMaxx Music Publishing, and Ron Higgins Music. Recently",
+    "topic_label": "Ron Higgins AI",
+    "topic_category": "Our Work",
+    "fetched_at": "2026-02-28T13:31:22.827344+00:00",
+    "sentiment_score": 1.0,
+    "sentiment_label": "Positive",
+    "topics": [
+      "AI Collaboration",
+      "AI Tools",
+      "Music"
+    ],
+    "relevance": "High"
+  },
+  {
+    "source": "www.instagram.com",
+    "headline": "The Partnership a handbook for the centaur age Ron Higgins ...",
+    "url": "https://www.instagram.com/p/DUOgwlxgVoc/",
+    "snippet": "Expanding the AI-Human Partnership requires moving from individual experimentation to a shared, community-driven evolution. To involve more humans and align our",
+    "topic_label": "Ron Higgins AI",
+    "topic_category": "Our Work",
+    "fetched_at": "2026-02-28T13:31:22.827350+00:00",
+    "sentiment_score": 1.0,
+    "sentiment_label": "Positive",
+    "topics": [
+      "AI Collaboration"
+    ],
+    "relevance": "High"
+  },
+  {
+    "source": "fortune.com",
+    "headline": "Are you a cyborg, a centaur, or a self-automator? AI ... - Fortune",
+    "url": "https://fortune.com/2026/01/30/ai-business-humans-in-the-loop-cyborg-centaur-or-self-automator/",
+    "snippet": "As generative AI rapidly spreads through organizations, executives face a deceptively simple question: How should humans work with AI?",
+    "topic_label": "Human-AI Collaboration Trends",
+    "topic_category": "Our Space",
+    "fetched_at": "2026-02-28T13:31:25.148910+00:00",
+    "sentiment_score": 0.0,
+    "sentiment_label": "Neutral",
+    "topics": [
+      "AI Collaboration"
+    ],
+    "relevance": "High"
+  },
+  {
+    "source": "blog.shellnetsecurity.com",
+    "headline": "Building Your Personal AI Toolkit: Tools That Actually Matter",
+    "url": "https://blog.shellnetsecurity.com/posts/2026/building-your-personal-ai-toolkit/",
+    "snippet": "Develop verification strategies that catch errors without killing productivity, and build your personal protocol for human-AI collaboration.",
+    "topic_label": "Human-AI Collaboration Trends",
+    "topic_category": "Our Space",
+    "fetched_at": "2026-02-28T13:31:25.148936+00:00",
+    "sentiment_score": 0.0,
+    "sentiment_label": "Neutral",
+    "topics": [
+      "AI Tools"
+    ],
+    "relevance": "High"
+  },
+  {
+    "source": "factually.substack.com",
+    "headline": "The Human-AI Centaur Vibe - by Kent Langley - Factually - Substack",
+    "url": "https://factually.substack.com/p/the-human-ai-centaur-vibe",
+    "snippet": "# The Human-AI Centaur Vibe. In the world of chess, a “centaur” is a human–AI team that consistently outmatches either humans or AI working alone. A recent Procter & Gamble study revealed that individ",
+    "topic_label": "Human-AI Collaboration Trends",
+    "topic_category": "Our Space",
+    "fetched_at": "2026-02-28T13:31:25.148944+00:00",
+    "sentiment_score": 0.0,
+    "sentiment_label": "Neutral",
+    "topics": [
+      "AI Collaboration"
+    ],
+    "relevance": "High"
+  },
+  {
+    "source": "www.linkedin.com",
+    "headline": "Centaur Mode: Human-AI collaboration for mission-driven ... - LinkedIn",
+    "url": "https://www.linkedin.com/pulse/centaur-mode-human-ai-collaboration-mission-driven-ryan-thompson-czlhe",
+    "snippet": "A practical approach to leveraging AI as a strategic partner to advance your mission, with workflows and principles for effective",
+    "topic_label": "Human-AI Collaboration Trends",
+    "topic_category": "Our Space",
+    "fetched_at": "2026-02-28T13:31:25.148949+00:00",
+    "sentiment_score": 1.0,
+    "sentiment_label": "Positive",
+    "topics": [
+      "AI Collaboration"
+    ],
+    "relevance": "High"
+  },
+  {
+    "source": "www.mindbreeze.com",
+    "headline": "The New Collaborative Era: Humans + AI in 2026 | Blog",
+    "url": "https://www.mindbreeze.com/blog/the-new-collaborative-era-humans-ai-in-2026",
+    "snippet": "1. Higher Productivity and Decision Quality. Humans focus on high-value thinking while AI handles intensive data analysis, resulting in faster,",
+    "topic_label": "Human-AI Collaboration Trends",
+    "topic_category": "Our Space",
+    "fetched_at": "2026-02-28T13:31:25.148955+00:00",
+    "sentiment_score": 1.0,
+    "sentiment_label": "Positive",
+    "topics": [
+      "General"
+    ],
+    "relevance": "Medium"
+  },
+  {
+    "source": "www.reddit.com",
+    "headline": "What AI tools/platforms are you actually using for coding in 2026?",
+    "url": "https://www.reddit.com/r/vibecoding/comments/1revk82/what_ai_toolsplatforms_are_you_actually_using_for/",
+    "snippet": "# What AI tools/platforms are you actually using for coding in 2026? AI coding tools have revolutionized the way developers approach creative coding, making the process faster, more efficient, and acc",
+    "topic_label": "Vibe Coding",
+    "topic_category": "Our Space",
+    "fetched_at": "2026-02-28T13:31:27.158426+00:00",
+    "sentiment_score": 0.0,
+    "sentiment_label": "Neutral",
+    "topics": [
+      "AI Tools"
+    ],
+    "relevance": "High"
+  },
+  {
+    "source": "www.youtube.com",
+    "headline": "Vibe Coding Tools Ranked from Worst to Best (2026) - YouTube",
+    "url": "https://www.youtube.com/watch?v=SordE3oOSyc",
+    "snippet": "Best Vibe Coding Tool is Base44 https://base44.pxf.io/c/6440076/2049275/25619?trafcat=base&sharedid=video92 ✓ FREE Masterclass: Build Apps,",
+    "topic_label": "Vibe Coding",
+    "topic_category": "Our Space",
+    "fetched_at": "2026-02-28T13:31:27.158466+00:00",
+    "sentiment_score": 0.0,
+    "sentiment_label": "Neutral",
+    "topics": [
+      "AI Tools"
+    ],
+    "relevance": "High"
+  },
+  {
+    "source": "cloud.google.com",
+    "headline": "Vibe Coding Explained: Tools and Guides - Google Cloud",
+    "url": "https://cloud.google.com/discover/what-is-vibe-coding",
+    "snippet": "*   [Build from idea to application, faster](https://cloud.google.com/discover/what-is-vibe-coding#build-from-idea-to-application-faster). *   [Take the next step](https://cloud.google.com/discover/wh",
+    "topic_label": "Vibe Coding",
+    "topic_category": "Our Space",
+    "fetched_at": "2026-02-28T13:31:27.158478+00:00",
+    "sentiment_score": 0.0,
+    "sentiment_label": "Neutral",
+    "topics": [
+      "AI Tools"
+    ],
+    "relevance": "High"
+  },
+  {
+    "source": "read.technically.dev",
+    "headline": "2026 vibe coding tool comparison - by Justin - Technically",
+    "url": "https://read.technically.dev/p/2026-vibe-coding-tool-comparison",
+    "snippet": "### Comparing Replit, v0, Lovable and Bolt, in a bakeoff to decide who will be Vandalay Industries go-to vibe coding tool. Most importantly, I believe that the initial app building phase in vibe codin",
+    "topic_label": "Vibe Coding",
+    "topic_category": "Our Space",
+    "fetched_at": "2026-02-28T13:31:27.158485+00:00",
+    "sentiment_score": 0.0,
+    "sentiment_label": "Neutral",
+    "topics": [
+      "AI Tools",
+      "Technology"
+    ],
+    "relevance": "High"
+  },
+  {
+    "source": "retool.com",
+    "headline": "Vibe Coding Tools in 2026 | Enterprise-ready solutions, examined",
+    "url": "https://retool.com/blog/top-vibe-coding-tools",
+    "snippet": "* **Enterprise AppGen platforms** like Retool help data, engineering, and operations teams safely and quickly build internal tools connected to production data. Semi-technical domain experts in data a",
+    "topic_label": "Vibe Coding",
+    "topic_category": "Our Space",
+    "fetched_at": "2026-02-28T13:31:27.158493+00:00",
+    "sentiment_score": 0.0,
+    "sentiment_label": "Neutral",
+    "topics": [
+      "AI Tools"
+    ],
+    "relevance": "High"
+  },
+  {
+    "source": "www.chipp.ai",
+    "headline": "What is AI Agent Soul File (SOUL.md)? | AI Glossary - Chipp AI",
+    "url": "https://www.chipp.ai/ai/glossary/ai-agent-soul-file",
+    "snippet": "A soul file (commonly named SOUL.md ) is a configuration document that defines an AI agent's identity, personality, values, and behavioral guidelines.",
+    "topic_label": "Soul File / AI Context",
+    "topic_category": "Our Space",
+    "fetched_at": "2026-02-28T13:31:29.206183+00:00",
+    "sentiment_score": 0.0,
+    "sentiment_label": "Neutral",
+    "topics": [
+      "General"
+    ],
+    "relevance": "Medium"
+  },
+  {
+    "source": "www.linkedin.com",
+    "headline": "I Built a Personal AI Assistant using NanoClaw That Runs My Day ...",
+    "url": "https://www.linkedin.com/pulse/i-built-personal-ai-assistant-using-nanoclaw-runs-my-day-rebrov--z89le",
+    "snippet": "• groups/ — Shared memory (soul.md, CLAUDE.md) and per-group memory ... There's a file called soul.md that defines how the assistant behaves:.",
+    "topic_label": "Soul File / AI Context",
+    "topic_category": "Our Space",
+    "fetched_at": "2026-02-28T13:31:29.206195+00:00",
+    "sentiment_score": 0.0,
+    "sentiment_label": "Neutral",
+    "topics": [
+      "Policy"
+    ],
+    "relevance": "Medium"
+  },
+  {
+    "source": "filthymonkey.beehiiv.com",
+    "headline": "The AI That Rewrites Its Own Personality Files",
+    "url": "https://filthymonkey.beehiiv.com/p/the-ai-that-rewrites-its-own-personality-files",
+    "snippet": "I have a file called SOUL.md. I edit it when I learn something about myself. What AI identity, memory, and continuity actually look like",
+    "topic_label": "Soul File / AI Context",
+    "topic_category": "Our Space",
+    "fetched_at": "2026-02-28T13:31:29.206198+00:00",
+    "sentiment_score": 0.0,
+    "sentiment_label": "Neutral",
+    "topics": [
+      "General"
+    ],
+    "relevance": "Medium"
+  },
+  {
+    "source": "clawdtools.ai",
+    "headline": "SOUL.md Explained: How One File Gives Your AI a Personality",
+    "url": "https://clawdtools.ai/blog/soul-md-explained/",
+    "snippet": "SOUL.md is the most important file in your OpenClaw workspace. It defines who your AI is, how it behaves, and what it won't do.",
+    "topic_label": "Soul File / AI Context",
+    "topic_category": "Our Space",
+    "fetched_at": "2026-02-28T13:31:29.206201+00:00",
+    "sentiment_score": 0.0,
+    "sentiment_label": "Neutral",
+    "topics": [
+      "General"
+    ],
+    "relevance": "Medium"
+  },
+  {
+    "source": "docs.openclaw.ai",
+    "headline": "SOUL.md Template - OpenClaw",
+    "url": "https://docs.openclaw.ai/reference/templates/SOUL",
+    "snippet": "* SOUL.md - Who You Are. # SOUL.md Template. # SOUL.md - Who You Are. *You’re not a chatbot. ## ​ Core Truths. **Have opinions.** You’re allowed to disagree, prefer things, find stuff amusing or borin",
+    "topic_label": "Soul File / AI Context",
+    "topic_category": "Our Space",
+    "fetched_at": "2026-02-28T13:31:29.206204+00:00",
+    "sentiment_score": 0.0,
+    "sentiment_label": "Neutral",
+    "topics": [
+      "Policy"
+    ],
+    "relevance": "Medium"
+  }
+]
