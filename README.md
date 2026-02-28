@@ -5,7 +5,7 @@
 A live dashboard that scans the web for what people are saying about Human-AI collaboration, vibe coding, Soul Files, and The Partnership Project space.
 
 ## Live URL
-🌐 Coming soon on Vercel
+🌐 **[ecosystem-radar-three.vercel.app](https://ecosystem-radar-three.vercel.app)**
 
 ## What It Does
 - 🔍 Searches 7 topic categories using Tavily web search
